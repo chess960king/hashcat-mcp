@@ -1,0 +1,24 @@
+# Python virtual environment
+venv/
+
+# Hashcat temporary files
+/tmp/hashcat*
+*.potfile
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Results (may contain sensitive cracked passwords)
+results/session_log.json
+
+# Test hash files (may contain sensitive hashes)
+hashes/
